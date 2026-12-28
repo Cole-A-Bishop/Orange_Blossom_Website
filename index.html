@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Orange Blossom RV Services offers mobile RV repair and maintenance in the Pittsburgh, PA area, including winterization, electrical, plumbing, and appliance service."
+      content="Orange Blossom RV Services offers mobile RV repair across Hampton Roads and the Virginia Peninsula, including Norfolk, Portsmouth, and surrounding cities and counties."
     />
     <meta name="robots" content="index, follow" />
     <meta property="og:url" content="https://obrvsolutions.com/" />
@@ -13,11 +13,11 @@
     <meta property="og:title" content="Orange Blossom Mobile RV Solutions" />
     <meta
       property="og:description"
-      content="Mobile RV repair and maintenance in the Pittsburgh, PA area, including winterization, electrical, plumbing, and appliance service."
+      content="Mobile RV repair across Hampton Roads and the Virginia Peninsula, including Norfolk, Portsmouth, and surrounding cities and counties."
     />
     <link rel="canonical" href="https://obrvsolutions.com/" />
     <title>Orange Blossom Mobile RV Solutions</title>
-    <link rel="stylesheet" href="styles.css?v=2" />
+    <link rel="stylesheet" href="styles.css?v=3" />
     <link
       rel="stylesheet"
       href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
@@ -30,11 +30,73 @@
         "@type": "AutoRepair",
         "name": "Orange Blossom Mobile RV Solutions",
         "url": "https://obrvsolutions.com/",
-        "description": "Mobile RV repair and maintenance serving the Pittsburgh, PA area, including winterization, electrical, plumbing, and appliance service.",
-        "areaServed": {
-          "@type": "City",
-          "name": "Pittsburgh, PA"
-        },
+        "description": "Mobile RV repair serving Norfolk, Portsmouth, and other Hampton Roads independent cities, plus Gloucester, Isle of Wight, James City, York, and Surry Counties, Virginia.",
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Newport News, VA"
+          },
+          {
+            "@type": "City",
+            "name": "Suffolk, VA"
+          },
+          {
+            "@type": "City",
+            "name": "Chesapeake, VA"
+          },
+          {
+            "@type": "City",
+            "name": "Virginia Beach, VA"
+          },
+          {
+            "@type": "City",
+            "name": "Hampton, VA"
+          },
+          {
+            "@type": "City",
+            "name": "Poquoson, VA"
+          },
+          {
+            "@type": "City",
+            "name": "Williamsburg, VA"
+          },
+          {
+            "@type": "City",
+            "name": "Norfolk, VA"
+          },
+          {
+            "@type": "City",
+            "name": "Portsmouth, VA"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Gloucester County, VA"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Isle of Wight County, VA"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "James City County, VA"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "York County, VA"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Surry County, VA"
+          },
+          {
+            "@type": "Place",
+            "name": "Smithfield, VA"
+          },
+          {
+            "@type": "Place",
+            "name": "Gloucester Point, VA"
+          }
+        ],
         "telephone": "+1-412-204-7162",
         "email": "cole.a.bishop@obrvsolutions.com",
         "priceRange": "$$"
@@ -60,20 +122,67 @@
         </button>
         <ul class="nav-links" id="primary-nav">
           <li><a href="#contact">Contact</a></li>
+          <li><a href="#quote">Get a Quote</a></li>
           <li><a href="#service-map">Service Area</a></li>
-          <li><a href="#service-list">Services</a></li>
           <li><a href="#pricing">Pricing</a></li>
           <li><a href="#certifications">Certifications</a></li>
-          <li><a href="#about">About</a></li>
         </ul>
       </nav>
 
-      <div class="site-logo">
-        <img src="Logo/Working logo VS 1.8.png" alt="Orange Blossom Mobile RV Solutions logo" class="site-logo-img" />
-      </div>
     </header>
 
     <main>
+      <section class="section" id="about" aria-label="About Us">
+        <div class="card about-card">
+          <div>
+            <p class="about-copy">
+              Orange Blossom Mobile RV Solutions is a family-owned, mobile RV technician business
+              that brings solutions to you. Open on nights and weekends, we
+              service RVs throughout the Hampton Roads Region.
+            </p>
+            <p class="about-copy">
+              <strong
+                >Due to the unpredictable nature of Cole’s status as an active
+                duty servicemember, we have some, but limited capacity to be available on call.</strong
+              >
+            </p>
+            <h3 class="about-subheading">Who We Are:</h3>
+            <h4 class="about-name">Cole – Technician, Owner</h4>
+            <p class="about-copy">
+              Cole is an active duty servicemember with over 17 years of
+              experience that includes combat operations, special operations, maintenance, logistics, and several overseas
+              deployments. Cole developed his technical skills as a Marine Engineering Officer 
+              and Chief Engineer onboard Landing Craft Utility vessels. 
+              Discovering and solving technical challenges became a core part of his expertise. 
+              Vessels and RVs have similar systems and Cole has developed the additional skill required to service and repair RVs effectively.
+              As a Chief Warrant Officer 2 on the cusp of
+              retirement, Cole’s goal for the future is to build something
+              meaningful for his family. A constant fiddler, he enjoys working
+              with his hands and finding solutions for broken things. He has
+              the knowledge, resourcefulness, and physical ability to help you get back on the road.
+            </p>
+            <h4 class="about-name">Courtnee – Not a Technician, Owner</h4>
+            <p class="about-copy">
+              Courtnee is Cole’s better half. A professional grant writer by
+              day, Courtnee spends most of her nights and weekends wrangling
+              her and Cole’s four young kids. She is an avid reader and good
+              cook, but <strong>not</strong> mechanically inclined. She works
+              behind the scenes, keeping Orange Blossom running smoothly. If
+              she’s ever out on a service call, it’s just to learn something
+              new (or bring cookies to a customer).
+            </p>
+          </div>
+          <div class="about-logos">
+            <img src="Logo/Working logo VS 1.8.png" alt="Orange Blossom Mobile RV Solutions logo" class="site-logo-img" />
+            <img
+              src="Logo/RVTI-Crown.png"
+              alt="RV Technical Institute Level 1 and 2 technician and Level 3 chassis, slide-out, electrical, and electronics specialist badges"
+              class="site-logo-img"
+            />
+          </div>
+        </div>
+      </section>
+
       <section class="section" id="contact">
         <div class="section-heading">
           <h2>Contact Information</h2>
@@ -99,7 +208,13 @@
 
       <section class="section" id="service-map">
         <div class="section-heading">
-          <h2>Currently servicing the Pittsburgh PA area</h2>
+          <h2>Service Area: Hampton Roads &amp; Surrounding Counties</h2>
+          <p>
+            Coverage generally includes Newport News, including Fort Eustis, Norfolk, Portsmouth, Hampton,
+            Poquoson, Williamsburg, Suffolk, Chesapeake, and Virginia Beach, plus Gloucester,
+            Isle of Wight, James City, York, and Surry Counties. Smithfield and Gloucester Point
+            are included within those counties.
+          </p>
         </div>
         <div class="card-grid">
           <article class="card">
@@ -107,73 +222,12 @@
               id="service-map-canvas"
               class="map-frame"
               role="img"
-              aria-label="Map of the Pittsburgh PA area serviced by Orange Blossom Mobile RV Solutions, with the general 25 mile service radius highlighted"
+              aria-label="Map showing shaded city and county service areas for Newport News, including Fort Eustis, Norfolk, Portsmouth, Hampton, Poquoson, Williamsburg, Suffolk, Chesapeake, Virginia Beach, Gloucester, Isle of Wight, James City, York, and Surry Counties, including Smithfield and Gloucester Point, Virginia"
             ></div>
+            <p id="rv-park-note" role="status" aria-live="polite">
+              Pins show OpenStreetMap-listed RV parks and RV-friendly campgrounds; listings may be incomplete.
+            </p>
           </article>
-        </div>
-      </section>
-
-      <section class="section" id="service-list">
-        <div class="section-heading">
-          <h2>Full-Service RV Repair &amp; Maintenance</h2>
-        </div>
-        <div class="service-grid">
-          <div class="service-item">
-            <h3>Winterization</h3>
-            <p>Full system prep, antifreeze application, and water system protection</p>
-          </div>
-          <div class="service-item">
-            <h3>De-winterization</h3>
-            <p>System flush and leak inspection</p>
-          </div>
-          <div class="service-item">
-            <h3>Pre-Trip Inspections</h3>
-            <p>Comprehensive inspection of all major systems before travel</p>
-          </div>
-          <div class="service-item">
-            <h3>Electrical Diagnostics</h3>
-            <p>12V/120V troubleshooting for converters, batteries, fuses, and outlets</p>
-          </div>
-          <div class="service-item">
-            <h3>Plumbing Troubleshooting &amp; Repair</h3>
-            <p>Repairs for leaks, pumps, fittings, water heaters, toilets, and valves</p>
-          </div>
-          <div class="service-item">
-            <h3>Slide-out Repair</h3>
-            <p>Motor, track, and seal repair, plus alignment and mechanism adjustments</p>
-          </div>
-          <div class="service-item">
-            <h3>LP Gas Diagnostics</h3>
-            <p>Regulator testing, leak checks, and appliance ignition troubleshooting</p>
-          </div>
-          <div class="service-item">
-            <h3>Appliance Troubleshooting</h3>
-            <p>A/C units, refrigerators, furnaces, and water heaters</p>
-          </div>
-          <div class="service-item">
-            <h3>Roof &amp; Seal Maintenance</h3>
-            <p>Inspections, resealing, and vent repair</p>
-          </div>
-          <div class="service-item">
-            <h3>Battery &amp; Charging System Service</h3>
-            <p>Testing, replacement, and wiring corrections</p>
-          </div>
-          <div class="service-item">
-            <h3>Awning Repair</h3>
-            <p>Fabric, arm, and motor repair, plus alignment adjustments</p>
-          </div>
-          <div class="service-item">
-            <h3>Leveling System Service</h3>
-            <p>Basic diagnostics and repair for electric and hydraulic systems</p>
-          </div>
-          <div class="service-item">
-            <h3>Safety System Checks</h3>
-            <p>Detectors, breakaway switches, and emergency exits</p>
-          </div>
-          <div class="service-item">
-            <h3>General RV Maintenance</h3>
-            <p>Lubrication, adjustments, and minor repairs</p>
-          </div>
         </div>
       </section>
 
@@ -192,280 +246,530 @@
           </div>
           <div class="service-item">
             <h3>Mileage</h3>
-            <p>$1.00 per mile for any distance over 25 miles</p>
+            <p>
+              $1.00 per one-way road mile beyond 25 miles, measured from the Fort Eustis Welcome Center using Google Maps.
+            </p>
           </div>
         </div>
       </section>
 
+      <section class="section" id="quote">
+        <div class="section-heading">
+          <h2>Request a General Estimate</h2>
+          <p>
+            Enter the RV’s service location to calculate one-way Google Maps driving distance from the Fort Eustis Welcome Center.
+            Estimates use your requested labor hours and published pricing; final pricing is confirmed after we review
+            the repair. You can calculate an estimate without contact details; provide them below if you decide to
+            email a quote request.
+          </p>
+        </div>
+        <form class="quote-form" id="quote-form">
+          <h3>RV information (optional)</h3>
+          <div class="quote-fields">
+            <label class="quote-field">
+              RV type
+              <select name="rv_type">
+                <option value="">Choose an RV type</option>
+                <option>Class A Motorhome</option>
+                <option>Class B Motorhome / Camper Van</option>
+                <option>Class B+ Motorhome</option>
+                <option>Class C Motorhome</option>
+                <option>Super C Motorhome</option>
+                <option>Bus Conversion</option>
+                <option>Fifth Wheel</option>
+                <option>Travel Trailer</option>
+                <option>Toy Hauler</option>
+                <option>Pop-Up / Folding Camper</option>
+                <option>Hybrid Travel Trailer</option>
+                <option>Teardrop Trailer</option>
+                <option>Truck Camper</option>
+                <option>Destination Trailer</option>
+                <option>Park Model RV</option>
+                <option>Horse Trailer with Living Quarters</option>
+                <option>Other / Not Sure</option>
+              </select>
+            </label>
+            <label class="quote-field">
+              RV make
+              <input type="text" name="rv_make" />
+            </label>
+            <label class="quote-field">
+              RV model
+              <input type="text" name="rv_model" />
+            </label>
+            <label class="quote-field">
+              RV year
+              <input type="text" name="rv_year" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" placeholder="e.g., 2020" title="Enter a four-digit year" />
+            </label>
+          </div>
+          <h3>Service details</h3>
+          <div class="quote-fields">
+            <label class="quote-field">
+              RV component or system
+              <select name="component" required>
+                <option value="">Choose a component or system</option>
+                <option>Furnace</option>
+                <option>A/C System</option>
+                <option>Plumbing</option>
+                <option>Water Heater</option>
+                <option>Refrigerator</option>
+                <option>Electrical System</option>
+                <option>Battery and Charging System</option>
+                <option>LP Gas System</option>
+                <option>Slide-out</option>
+                <option>Awning</option>
+                <option>Leveling System</option>
+                <option>Roof and Seals</option>
+                <option>Safety System</option>
+                <option>Chassis</option>
+                <option>Other / Not Sure</option>
+              </select>
+            </label>
+            <label class="quote-field quote-field--wide">
+              Describe the issue
+              <textarea name="issue_details" rows="5" placeholder="Please describe the issue and any relevant details." required></textarea>
+            </label>
+            <label class="quote-field">
+              Approximate labor hours (1-hour minimum)
+              <input type="number" name="labor_hours" min="1" step="0.5" value="1" required />
+            </label>
+            <label class="quote-field quote-field--wide">
+              RV service location
+              <input
+                type="text"
+                id="quote-location"
+                name="service_location"
+                autocomplete="street-address"
+                placeholder="Street address, city, state, ZIP"
+                required
+              />
+            </label>
+          </div>
+          <button class="button primary quote-button" id="calculate-quote" type="button">
+            Calculate mileage and estimate
+          </button>
+          <p class="quote-status" id="quote-route-status" role="status" aria-live="polite"></p>
+          <div class="quote-estimate" id="quote-estimate" hidden aria-labelledby="quote-estimate-heading">
+            <h3 id="quote-estimate-heading">Preliminary estimate</h3>
+            <dl>
+              <div><dt>One-way Google Maps route</dt><dd id="quote-distance"></dd></div>
+              <div><dt>Call-out fee</dt><dd>$150.00</dd></div>
+              <div><dt>Estimated labor</dt><dd id="quote-labor"></dd></div>
+              <div><dt>Mileage beyond the first 25 miles</dt><dd id="quote-mileage"></dd></div>
+              <div class="quote-estimate-total"><dt>Estimated total</dt><dd id="quote-total"></dd></div>
+            </dl>
+            <a class="quote-map-link" id="quote-map-link" target="_blank" rel="noopener noreferrer">
+              View this route in Google Maps
+            </a>
+            <p>Parts, additional labor, and final service availability are confirmed after we review your request.</p>
+          </div>
+          <h3>Send your quote request</h3>
+          <div class="quote-fields">
+            <label class="quote-field">
+              Your name
+              <input type="text" name="name" autocomplete="name" required />
+            </label>
+            <label class="quote-field">
+              Email address
+              <input type="email" name="email" autocomplete="email" required />
+            </label>
+            <label class="quote-field">
+              Phone number
+              <input type="tel" name="phone" autocomplete="tel" required />
+            </label>
+          </div>
+          <div class="quote-honeypot" aria-hidden="true">
+            <label>Leave this field blank <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" /></label>
+          </div>
+          <input type="hidden" name="_subject" value="New RV service quote request" />
+          <input type="hidden" name="one_way_route_miles" />
+          <input type="hidden" name="call_out_fee" value="150.00" />
+          <input type="hidden" name="estimated_labor_amount" />
+          <input type="hidden" name="estimated_mileage_fee" />
+          <input type="hidden" name="preliminary_estimate" />
+          <button class="button primary quote-button" id="submit-quote" type="submit" disabled>
+            Email quote request
+          </button>
+          <p class="quote-status" id="quote-submit-status" role="status" aria-live="polite">
+            Google Maps mileage lookup is not configured yet. Please call or text us to request service.
+          </p>
+          <p class="quote-disclosure">
+            This is a general estimate, not a guaranteed quote. If you submit the request, the information you provide
+            will be sent to our email through Formspree.
+          </p>
+        </form>
+      </section>
+
       <section class="section" id="certifications">
         <div class="section-heading">
-          <h2>RV Technical Institute Certifications</h2>
+          <h2>Industry Standard Certifications</h2>
         </div>
-        <div class="card-grid">
+        <div class="card-grid card-grid--certs">
           <article class="card">
             <img
-              src="Certifications/RVTI certifications/RTVI_Level_1.png"
+              src="Certifications/RVTI certs/RTVI_Level_1.png"
               alt="Cole Bishop's Certified Level 1 RV Technician certificate from RV Technical Institute"
               class="cert-image"
             />
           </article>
           <article class="card">
             <img
-              src="Certifications/RVTI certifications/RVTI Level two.jpeg"
+              src="Certifications/RVTI certs/RVTI Level two.jpeg"
               alt="Cole Bishop's Certified Level 2 RV Technician certificate from RV Technical Institute"
               class="cert-image"
             />
           </article>
           <article class="card">
             <img
-              src="Certifications/RVTI certifications/RVTI Level 3 Certified Chassis Specialist.png"
+              src="Certifications/RVTI certs/RVTI Level 3 Certified Chassis Specialist.png"
               alt="Cole Bishop's Certified Level 3 Chassis Specialist certificate from RV Technical Institute"
               class="cert-image"
             />
           </article>
           <article class="card">
             <img
-              src="Certifications/RVTI certifications/Certified Levl 3 RV Electrical Specialist.png"
+              src="Certifications/RVTI certs/Certified Levl 3 RV Electrical Specialist.png"
               alt="Cole Bishop's Certified Level 3 RV Electrical Specialist certificate from RV Technical Institute"
               class="cert-image"
             />
           </article>
+          <article class="card">
+            <img
+              src="Certifications/RVTI certs/Certified Level 3 Electronic Specialist.png"
+              alt="Cole Bishop's Certified Level 3 Electronic Specialist certificate from RV Technical Institute"
+              class="cert-image"
+            />
+          </article>
+          <article class="card">
+            <img
+              src="Certifications/RVTI certs/RVTI Level 3 RV Slide-out Specialist.png"
+              alt="Cole Bishop's Certified Level 3 RV Slide-Out Specialist certificate from RV Technical Institute"
+              class="cert-image"
+            />
+          </article>
         </div>
       </section>
 
-      <section class="section" id="lippert-certifications">
-        <div class="section-heading">
-          <h2>Lippert Certifications</h2>
-        </div>
+      <section class="section" id="ac-systems-training">
+        <div class="section-heading"><h2>Vendor A/C Systems Certifications</h2></div>
         <div class="card-grid card-grid--certs">
           <article class="card">
             <img
-              src="Certifications/Lippert Cerifications/Axles, Brakes, and Frames.png"
-              alt="Lippert Axles, Brakes, and Frames certification"
+              src="Certifications/Vendor AC Systems training/Dometic Specialty Air Conditioning Repairs Course.jpeg"
+              alt="Dometic Specialty Air Conditioning Repairs Course certificate"
               class="cert-image"
             />
           </article>
           <article class="card">
             <img
-              src="Certifications/Lippert Cerifications/Ground Control Electric Leveling.png"
-              alt="Lippert Ground Control Electric Leveling certification"
+              src="Certifications/Vendor AC Systems training/GE RV Air Conditioner Training- 2hrs.png"
+              alt="GE RV Air Conditioner Training certificate"
               class="cert-image"
             />
           </article>
           <article class="card">
             <img
-              src="Certifications/Lippert Cerifications/Ground Control TT Electric Leveling.png"
-              alt="Lippert Ground Control TT Electric Leveling certification"
-              class="cert-image"
-            />
-          </article>
-          <article class="card">
-            <img
-              src="Certifications/Lippert Cerifications/Level-Up for Towbles.png"
-              alt="Lippert Level-Up for Towables certification"
-              class="cert-image"
-            />
-          </article>
-          <article class="card">
-            <img
-              src="Certifications/Lippert Cerifications/Lippert_Off_Grid_Energy_Solar.jpeg"
-              alt="Lippert Off-Grid Energy Solar certification"
-              class="cert-image"
-            />
-          </article>
-          <article class="card">
-            <img
-              src="Certifications/Lippert Cerifications/Kwikee Steps.png"
-              alt="Lippert Kwikee Steps certification"
-              class="cert-image"
-            />
-          </article>
-          <article class="card">
-            <img
-              src="Certifications/Lippert Cerifications/Motorized Hydraulic Leveling.png"
-              alt="Lippert Motorized Hydraulic Leveling certification"
-              class="cert-image"
-            />
-          </article>
-          <article class="card">
-            <img
-              src="Certifications/Lippert Cerifications/Power Gear Motorized Hydraulic Leveling.png"
-              alt="Lippert Power Gear Motorized Hydraulic Leveling certification"
-              class="cert-image"
-            />
-          </article>
-          <article class="card">
-            <img
-              src="Certifications/Lippert Cerifications/Lippert Tongue and Stabilizers.pdf.png"
-              alt="Lippert Tongue and Stabilizers certification"
-              class="cert-image"
-            />
-          </article>
-          <article class="card">
-            <img
-              src="Certifications/Lippert Cerifications/Lippert Anti-Lock Brake System.pdf.png"
-              alt="Lippert Anti-Lock Brake System certification"
-              class="cert-image"
-            />
-          </article>
-          <article class="card">
-            <img
-              src="Certifications/Lippert Cerifications/Lippert OneControl (myRV).png"
-              alt="Lippert OneControl (myRV) certification"
-              class="cert-image"
-            />
-          </article>
-          <article class="card">
-            <img
-              src="Certifications/Lippert Cerifications/Lippert OneControl X Series.png"
-              alt="Lippert OneControl X Series certification"
-              class="cert-image"
-            />
-          </article>
-          <article class="card">
-            <img
-              src="Certifications/Lippert Cerifications/Lippert OneControl X Series Monitor Panels.png"
-              alt="Lippert OneControl X Series Monitor Panels certification"
+              src="Certifications/Vendor AC Systems training/Lippert Furrion Air Conditioning.jpeg"
+              alt="Lippert Furrion Air Conditioning certificate"
               class="cert-image"
             />
           </article>
         </div>
       </section>
 
-      <section class="section" id="dometic-certifications">
-        <div class="section-heading">
-          <h2>Dometic Certifications</h2>
-        </div>
+      <section class="section" id="awning-repair-systems-training">
+        <div class="section-heading"><h2>Vendor Awning Systems Certifications</h2></div>
         <div class="card-grid card-grid--certs">
           <article class="card">
             <img
-              src="Certifications/Dometic Certifications/Batteries.png"
-              alt="Dometic Batteries certification"
+              src="Certifications/Vendor Awning Repair Systems/Dometic Specialty Awning Repairs Course.jpeg"
+              alt="Dometic Specialty Awning Repairs Course certificate"
               class="cert-image"
             />
           </article>
           <article class="card">
             <img
-              src="Certifications/Dometic Certifications/Battery_Chargers_and_Converters.png"
-              alt="Dometic Battery Chargers and Converters certification"
+              src="Certifications/Vendor Awning Repair Systems/Lippert Girard Awnings.png"
+              alt="Lippert Girard Awnings certificate"
               class="cert-image"
             />
           </article>
           <article class="card">
             <img
-              src="Certifications/Dometic Certifications/Batter Manager Smart Compnents.png"
-              alt="Dometic Battery Manager Smart Components certification"
-              class="cert-image"
-            />
-          </article>
-          <article class="card">
-            <img
-              src="Certifications/Dometic Certifications/Charge Controllers.png"
-              alt="Dometic Charge Controllers certification"
-              class="cert-image"
-            />
-          </article>
-          <article class="card">
-            <img
-              src="Certifications/Dometic Certifications/Inverters and Chargers.png"
-              alt="Dometic Inverters and Chargers certification"
-              class="cert-image"
-            />
-          </article>
-          <article class="card">
-            <img
-              src="Certifications/Dometic Certifications/Power Problems & Solar Sizing.png"
-              alt="Dometic Power Problems & Solar Sizing certification"
-              class="cert-image"
-            />
-          </article>
-          <article class="card">
-            <img
-              src="Certifications/Dometic Certifications/PowerTrak.png"
-              alt="Dometic PowerTrak certification"
-              class="cert-image"
-            />
-          </article>
-          <article class="card">
-            <img
-              src="Certifications/Dometic Certifications/Pre-Wiring.png"
-              alt="Dometic Pre-Wiring certification"
-              class="cert-image"
-            />
-          </article>
-          <article class="card">
-            <img
-              src="Certifications/Dometic Certifications/Solar Panels.png"
-              alt="Dometic Solar Panels certification"
-              class="cert-image"
-            />
-          </article>
-          <article class="card">
-            <img
-              src="Certifications/Dometic Certifications/Transfer Switches.png"
-              alt="Dometic Transfer Switches certification"
+              src="Certifications/Vendor Awning Repair Systems/Lippert Solera Awnings.png"
+              alt="Lippert Solera Awnings certificate"
               class="cert-image"
             />
           </article>
         </div>
       </section>
 
-      <section class="section" id="battle-born-certifications">
-        <div class="section-heading">
-          <h2>Battle Born Certifications</h2>
-        </div>
+      <section class="section" id="chassis-training">
+        <div class="section-heading"><h2>Vendor Chassis Certifications</h2></div>
         <div class="card-grid card-grid--certs">
           <article class="card">
             <img
-              src="Certifications/Battle Born Certification/Building Lithium Power.png"
-              alt="Battle Born Building Lithium Power Systems certification"
+              src="Certifications/Vendor Chassis Training/Axles, Brakes, and Frames.png"
+              alt="Lippert Axles, Brakes, and Frames certificate"
+              class="cert-image"
+            />
+          </article>
+          <article class="card">
+            <img
+              src="Certifications/Vendor Chassis Training/Kwikee Steps.png"
+              alt="Lippert Kwikee Steps certificate"
+              class="cert-image"
+            />
+          </article>
+          <article class="card">
+            <img
+              src="Certifications/Vendor Chassis Training/Lippert Anti-Lock Brake System.pdf.png"
+              alt="Lippert Anti-Lock Brake System certificate"
+              class="cert-image"
+            />
+          </article>
+          <article class="card">
+            <img
+              src="Certifications/Vendor Chassis Training/Lippert Tongue and Stabilizers.pdf.png"
+              alt="Lippert Tongue and Stabilizers certificate"
               class="cert-image"
             />
           </article>
         </div>
       </section>
 
-      <section class="section" id="about">
-        <div class="section-heading">
-          <h2>About Us</h2>
-        </div>
-        <div class="card about-card">
-          <p class="about-copy">
-            Orange Blossom Mobile RV Solutions is a family-owned, mobile RV technician business
-            that brings solutions to you. Open on nights and weekends, we
-            service RVs generally within a 25-mile radius of Allison Park,
-            PA. Service calls completed outside of this radius will incur an
-            additional fee.
-          </p>
-          <p class="about-copy">
-            <strong
-              >Due to the unpredictable nature of Cole’s status as an active
-              duty servicemember, we have some, but limited capacity to be available on call.</strong
-            >
-          </p>
-          <h3 class="about-subheading">Who We Are:</h3>
-          <h4 class="about-name">Cole – Technician, Owner</h4>
-          <p class="about-copy">
-            Cole is an active duty servicemember with over 17 years of
-            experience that includes combat operations, special operations, maintenance, logistics, and several overseas
-            deployments. As a Chief Warrant Officer 2 on the cusp of
-            retirement, Cole’s goal for the future is to build something
-            meaningful for his family. A constant fiddler, he enjoys working
-            with his hands and finding solutions for broken things. He has
-            the knowledge, resourcefulness, and physical ability to help you get back on the road.
-          </p>
-          <h4 class="about-name">Courtnee – Not a Technician, Owner</h4>
-          <p class="about-copy">
-            Courtnee is Cole’s better half. A professional grant writer by
-            day, Courtnee spends most of her nights and weekends wrangling
-            her and Cole’s four young kids. She is an avid reader and good
-            cook, but <strong>not</strong> mechanically inclined. She works
-            behind the scenes, keeping Orange Blossom running smoothly. If
-            she’s ever out on a service call, it’s just to learn something
-            new (or bring cookies to a customer).
-          </p>
+      <section class="section" id="electrical-systems-training">
+        <div class="section-heading"><h2>Vendor Electrical Systems Certifications</h2></div>
+        <div class="card-grid card-grid--certs">
+          <article class="card">
+            <img
+              src="Certifications/Vendor Electrical Systems Training/Battle Born Building Lithium Power.png"
+              alt="Battle Born Building Lithium Power certificate"
+              class="cert-image"
+            />
+          </article>
+          <article class="card">
+            <img
+              src="Certifications/Vendor Electrical Systems Training/Dometic 2Power Problems &amp; Solar Sizing.png"
+              alt="Dometic Power Problems and Solar Sizing certificate"
+              class="cert-image"
+            />
+          </article>
+          <article class="card">
+            <img
+              src="Certifications/Vendor Electrical Systems Training/Dometic Batteries.png"
+              alt="Dometic Batteries certificate"
+              class="cert-image"
+            />
+          </article>
+          <article class="card">
+            <img
+              src="Certifications/Vendor Electrical Systems Training/Dometic Charge Controllers.png"
+              alt="Dometic Charge Controllers certificate"
+              class="cert-image"
+            />
+          </article>
+          <article class="card">
+            <img
+              src="Certifications/Vendor Electrical Systems Training/Dometic Inverters and Chargers.png"
+              alt="Dometic Inverters and Chargers certificate"
+              class="cert-image"
+            />
+          </article>
+          <article class="card">
+            <img
+              src="Certifications/Vendor Electrical Systems Training/Dometic Pre-Wiring.png"
+              alt="Dometic Pre-Wiring certificate"
+              class="cert-image"
+            />
+          </article>
+          <article class="card">
+            <img
+              src="Certifications/Vendor Electrical Systems Training/Dometic Transfer Switches.png"
+              alt="Dometic Transfer Switches certificate"
+              class="cert-image"
+            />
+          </article>
+          <article class="card">
+            <img
+              src="Certifications/Vendor Electrical Systems Training/Dometic_Battery_Chargers_and_Converters.png"
+              alt="Dometic Battery Chargers and Converters certificate"
+              class="cert-image"
+            />
+          </article>
+          <article class="card">
+            <img
+              src="Certifications/Vendor Electrical Systems Training/Dometic_SOlar_Panels.png"
+              alt="Dometic Solar Panels certificate"
+              class="cert-image"
+            />
+          </article>
+          <article class="card">
+            <img
+              src="Certifications/Vendor Electrical Systems Training/Lippert_Off_Grid_Energy_Solar.jpeg"
+              alt="Lippert Off-Grid Energy Solar certificate"
+              class="cert-image"
+            />
+          </article>
         </div>
       </section>
+
+      <section class="section" id="electronic-systems-training">
+        <div class="section-heading"><h2>Vendor Electronic Systems Certifications</h2></div>
+        <div class="card-grid card-grid--certs">
+          <article class="card">
+            <img
+              src="Certifications/Vendor Electronic Systems Training/Dometic Battery Manager Smart Compnents.png"
+              alt="Dometic Battery Manager Smart Components certificate"
+              class="cert-image"
+            />
+          </article>
+          <article class="card">
+            <img
+              src="Certifications/Vendor Electronic Systems Training/Dometic PowerTrak.png"
+              alt="Dometic PowerTrak certificate"
+              class="cert-image"
+            />
+          </article>
+          <article class="card">
+            <img
+              src="Certifications/Vendor Electronic Systems Training/Garnet SeeLevel RV Product Training.jpeg"
+              alt="Garnet SeeLevel RV Product Training certificate"
+              class="cert-image"
+            />
+          </article>
+          <article class="card">
+            <img
+              src="Certifications/Vendor Electronic Systems Training/Lippert OneControl (myRV).png"
+              alt="Lippert OneControl myRV certificate"
+              class="cert-image"
+            />
+          </article>
+          <article class="card">
+            <img
+              src="Certifications/Vendor Electronic Systems Training/Lippert OneControl X Series Monitor Panels.png"
+              alt="Lippert OneControl X Series Monitor Panels certificate"
+              class="cert-image"
+            />
+          </article>
+          <article class="card">
+            <img
+              src="Certifications/Vendor Electronic Systems Training/Lippert OneControl X Series.png"
+              alt="Lippert OneControl X Series certificate"
+              class="cert-image"
+            />
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="furnace-systems-training">
+        <div class="section-heading"><h2>Vendor Furnace Systems Certifications</h2></div>
+        <div class="card-grid card-grid--certs">
+          <article class="card">
+            <img
+              src="Certifications/Vendor Furnace Systems Training/Dometic Specialty Furnance Repairs Course.jpeg"
+              alt="Dometic Specialty Furnace Repairs Course certificate"
+              class="cert-image"
+            />
+          </article>
+          <article class="card">
+            <img
+              src="Certifications/Vendor Furnace Systems Training/Lippert Furrion Furnace.jpeg"
+              alt="Lippert Furrion Furnace certificate"
+              class="cert-image"
+            />
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="leveling-systems-training">
+        <div class="section-heading"><h2>Vendor Leveling Systems Certifications</h2></div>
+        <div class="card-grid card-grid--certs">
+          <article class="card">
+            <img
+              src="Certifications/Vendor Leveling Systems Training/Ground Control Electric Leveling.png"
+              alt="Lippert Ground Control Electric Leveling certificate"
+              class="cert-image"
+            />
+          </article>
+          <article class="card">
+            <img
+              src="Certifications/Vendor Leveling Systems Training/Ground Control TT Electric Leveling.png"
+              alt="Lippert Ground Control TT Electric Leveling certificate"
+              class="cert-image"
+            />
+          </article>
+          <article class="card">
+            <img
+              src="Certifications/Vendor Leveling Systems Training/Level-Up for Towbles.png"
+              alt="Lippert Level-Up for Towables certificate"
+              class="cert-image"
+            />
+          </article>
+          <article class="card">
+            <img
+              src="Certifications/Vendor Leveling Systems Training/Motorized Hydraulic Leveling.png"
+              alt="Lippert Motorized Hydraulic Leveling certificate"
+              class="cert-image"
+            />
+          </article>
+          <article class="card">
+            <img
+              src="Certifications/Vendor Leveling Systems Training/Power Gear Motorized Hydraulic Leveling.png"
+              alt="Lippert Power Gear Motorized Hydraulic Leveling certificate"
+              class="cert-image"
+            />
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="refrigerator-systems-training">
+        <div class="section-heading"><h2>Vendor Refrigerator Systems Certifications</h2></div>
+        <div class="card-grid card-grid--certs">
+          <article class="card">
+            <img
+              src="Certifications/Vendor Refrigerator Systems Training/Dometic Specialty Refrigeration Repairs Course.jpeg"
+              alt="Dometic Specialty Refrigeration Repairs Course certificate"
+              class="cert-image"
+            />
+          </article>
+          <article class="card">
+            <img
+              src="Certifications/Vendor Refrigerator Systems Training/Lippert Furrion Refrigerators.jpeg"
+              alt="Lippert Furrion Refrigerators certificate"
+              class="cert-image"
+            />
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="water-heater-training">
+        <div class="section-heading"><h2>Vendor Water Heater Systems Certifications</h2></div>
+        <div class="card-grid card-grid--certs">
+          <article class="card">
+            <img
+              src="Certifications/Vendor Water Heater Training/Dometic Specialty Water Heater Course.jpeg"
+              alt="Dometic Specialty Water Heater Course certificate"
+              class="cert-image"
+            />
+          </article>
+          <article class="card">
+            <img
+              src="Certifications/Vendor Water Heater Training/Lippert Furrion Tankless Water Heater.jpeg"
+              alt="Lippert Furrion Tankless Water Heater certificate"
+              class="cert-image"
+            />
+          </article>
+          <article class="card">
+            <img
+              src="Certifications/Vendor Water Heater Training/Lippert Girard Tankless Water Heater.jpeg"
+              alt="Lippert Girard Tankless Water Heater certificate"
+              class="cert-image"
+            />
+          </article>
+        </div>
+      </section>
+
     </main>
 
     <div class="contact-fab-group">
@@ -487,6 +791,7 @@
       integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
       crossorigin=""
     ></script>
+    <script src="quote-config.js"></script>
     <script src="script.js"></script>
   </body>
 </html>
