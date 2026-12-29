@@ -140,7 +140,7 @@
               that brings solutions to you. Open on nights and weekends, we
               service RVs throughout the Hampton Roads Region.
             </p>
-            <h3 class="about-subheading">Who We Are:</h3>
+            <!-- <h3 class="about-subheading">Who We Are:</h3> -->
             <h4 class="about-name">Cole – Technician, Owner</h4>
             <p class="about-copy">
               Cole is an active duty servicemember with over 17 years of
@@ -171,6 +171,17 @@
               she’s ever out on a service call, it’s just to learn something
               new (or bring cookies to a customer).
             </p>
+            <div id="contact">
+              <h3 class="about-subheading">Contact Information</h3>
+              <p class="about-copy">
+                <strong>Email:</strong>
+                <a href="mailto:cole.a.bishop@obrvsolutions.com">cole.a.bishop@obrvsolutions.com</a>
+              </p>
+              <p class="about-copy">
+                <strong>Phone:</strong>
+                <a href="tel:+14122047162">(412) 204-7162</a>
+              </p>
+            </div>
           </div>
           <div class="about-logos">
             <img src="Logo/Working logo VS 1.8.png" alt="Orange Blossom Mobile RV Solutions logo" class="site-logo-img" />
@@ -183,37 +194,11 @@
         </div>
       </section>
 
-      <section class="section" id="contact">
-        <div class="section-heading">
-          <h2>Contact Information</h2>
-        </div>
-        <div class="contact-panel">
-          <div>
-            <p>
-              <strong>Email:</strong>
-              <a href="mailto:cole.a.bishop@obrvsolutions.com">cole.a.bishop@obrvsolutions.com</a>
-            </p>
-            <p>
-              <strong>Phone:</strong>
-              <a href="tel:+14122047162">(412) 204-7162</a>
-            </p>
-            <p><strong>Response Time:</strong> Replies within 1 business day.</p>
-          </div>
-          <div>
-            <p>
-              Cole is an active duty servicemember, and duty occasionally sends him out of town. The best way to reach us is by phone. Please call or text us so that we can coordinate our schedule with yours.    </p>
-          </div>
-        </div>
-      </section>
-
       <section class="section" id="service-map">
         <div class="section-heading">
           <h2>Service Area: Hampton Roads &amp; Surrounding Counties</h2>
           <p>
-            Coverage generally includes Newport News, including Fort Eustis, Norfolk, Portsmouth, Hampton,
-            Poquoson, Williamsburg, Suffolk, Chesapeake, and Virginia Beach, plus Gloucester,
-            Isle of Wight, James City, York, and Surry Counties. Smithfield and Gloucester Point
-            are included within those counties.
+            We are currently located at Fort Eustis, Virginia from now until the middle of April.
           </p>
         </div>
         <div class="card-grid">
@@ -262,46 +247,9 @@
             the repair. You can calculate an estimate without contact details; provide them below if you decide to
             email a quote request.
           </p>
+          <p>Parts are not included in this estimate and are charged at cost, with no markup.</p>
         </div>
         <form class="quote-form" id="quote-form">
-          <h3>RV information (optional)</h3>
-          <div class="quote-fields">
-            <label class="quote-field">
-              RV type
-              <select name="rv_type">
-                <option value="">Choose an RV type</option>
-                <option>Class A Motorhome</option>
-                <option>Class B Motorhome / Camper Van</option>
-                <option>Class B+ Motorhome</option>
-                <option>Class C Motorhome</option>
-                <option>Super C Motorhome</option>
-                <option>Bus Conversion</option>
-                <option>Fifth Wheel</option>
-                <option>Travel Trailer</option>
-                <option>Toy Hauler</option>
-                <option>Pop-Up / Folding Camper</option>
-                <option>Hybrid Travel Trailer</option>
-                <option>Teardrop Trailer</option>
-                <option>Truck Camper</option>
-                <option>Destination Trailer</option>
-                <option>Park Model RV</option>
-                <option>Horse Trailer with Living Quarters</option>
-                <option>Other / Not Sure</option>
-              </select>
-            </label>
-            <label class="quote-field">
-              RV make
-              <input type="text" name="rv_make" />
-            </label>
-            <label class="quote-field">
-              RV model
-              <input type="text" name="rv_model" />
-            </label>
-            <label class="quote-field">
-              RV year
-              <input type="text" name="rv_year" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" placeholder="e.g., 2020" title="Enter a four-digit year" />
-            </label>
-          </div>
           <h3>Service details</h3>
           <div class="quote-fields">
             <label class="quote-field">
@@ -364,17 +312,55 @@
             <p>Parts, additional labor, and final service availability are confirmed after we review your request.</p>
           </div>
           <h3>Send your quote request</h3>
+          <h4>Quote information</h4>
           <div class="quote-fields">
             <label class="quote-field">
-              Your name
+              RV type (optional)
+              <select name="rv_type">
+                <option value="">Choose an RV type</option>
+                <option>Class A Motorhome</option>
+                <option>Class B Motorhome / Camper Van</option>
+                <option>Class B+ Motorhome</option>
+                <option>Class C Motorhome</option>
+                <option>Super C Motorhome</option>
+                <option>Bus Conversion</option>
+                <option>Fifth Wheel</option>
+                <option>Travel Trailer</option>
+                <option>Toy Hauler</option>
+                <option>Pop-Up / Folding Camper</option>
+                <option>Hybrid Travel Trailer</option>
+                <option>Teardrop Trailer</option>
+                <option>Truck Camper</option>
+                <option>Destination Trailer</option>
+                <option>Park Model RV</option>
+                <option>Horse Trailer with Living Quarters</option>
+                <option>Other / Not Sure</option>
+              </select>
+            </label>
+            <label class="quote-field">
+              RV make (optional)
+              <input type="text" name="rv_make" />
+            </label>
+            <label class="quote-field">
+              RV model (optional)
+              <input type="text" name="rv_model" />
+            </label>
+            <label class="quote-field">
+              RV year (optional)
+              <input type="text" name="rv_year" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" placeholder="e.g., 2020" title="Enter a four-digit year" />
+            </label>
+          </div>
+          <div class="quote-fields">
+            <label class="quote-field">
+              Your name (required)
               <input type="text" name="name" autocomplete="name" required />
             </label>
             <label class="quote-field">
-              Email address
+              Email address (required)
               <input type="email" name="email" autocomplete="email" required />
             </label>
             <label class="quote-field">
-              Phone number
+              Phone number (required)
               <input type="tel" name="phone" autocomplete="tel" required />
             </label>
           </div>

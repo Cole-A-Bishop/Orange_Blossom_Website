@@ -118,7 +118,7 @@ a {
 }
 
 .nav-links a:focus-visible,
-.contact-panel a:focus-visible,
+#contact a:focus-visible,
 .button:focus-visible {
   outline: 3px solid #2c1d16;
   outline-offset: 3px;
@@ -209,8 +209,7 @@ h1 {
   gap: 1.5rem;
 }
 
-.card,
-.contact-panel {
+.card {
   background: #ffffff;
   border-radius: 1rem;
   padding: 1.5rem;
@@ -523,12 +522,6 @@ h1 {
   margin-bottom: 0.5rem;
   font-size: 1.1rem;
   color: #af5b2b;
-}
-
-.contact-panel {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-  gap: 1.5rem;
 }
 
 .contact-fab-group {
