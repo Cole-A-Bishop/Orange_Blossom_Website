@@ -291,6 +291,10 @@ h1 {
   font-weight: 700;
 }
 
+.quote-field[hidden] {
+  display: none;
+}
+
 .quote-field--wide {
   grid-column: 1 / -1;
 }

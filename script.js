@@ -98,6 +98,9 @@ document.addEventListener('DOMContentLoaded', () => {
   if (quoteForm) {
     const locationInput = document.getElementById('quote-location');
     const hoursInput = quoteForm.elements.namedItem('labor_hours');
+    const stateInput = quoteForm.elements.namedItem('service_state');
+    const countyInput = quoteForm.elements.namedItem('service_county');
+    const countyField = document.getElementById('quote-county-field');
     const calculateButton = document.getElementById('calculate-quote');
     const submitButton = document.getElementById('submit-quote');
     const routeStatus = document.getElementById('quote-route-status');
@@ -185,20 +188,31 @@ document.addEventListener('DOMContentLoaded', () => {
       }
 
       const hours = Number(hoursInput.value);
-      if (!hoursInput.validity.valid || !Number.isFinite(hours) || hours < 1) {
+      if (!hoursInput.validity.valid || !Number.isFinite(hours) || hours < 1 ||
+          !stateInput.validity.valid || (stateInput.value === 'PA' && !countyInput.validity.valid)) {
         estimatePanel.hidden = true;
+        quoteForm.elements.namedItem('estimated_labor_tax_rate').value = '';
+        quoteForm.elements.namedItem('estimated_labor_tax').value = '';
+        quoteForm.elements.namedItem('preliminary_estimate').value = '';
         return;
       }
 
       const laborAmount = hours * laborRate;
+      const laborTaxRate = stateInput.value === 'VA' ? 0 :
+        countyInput.value === 'philadelphia' ? 0.08 :
+          countyInput.value === 'allegheny' ? 0.07 : 0.06;
+      const laborTax = Math.round(laborAmount * laborTaxRate * 100) / 100;
       const mileageFee = Math.max(0, calculatedRoute.miles - includedMiles) * mileageRate;
-      const total = callOutFee + laborAmount + mileageFee;
+      const total = callOutFee + laborAmount + laborTax + mileageFee;
       document.getElementById('quote-distance').textContent = `${calculatedRoute.miles.toFixed(1)} miles`;
       document.getElementById('quote-labor').textContent = `${hours} hr × ${formatMoney(laborRate)} = ${formatMoney(laborAmount)}`;
+      document.getElementById('quote-labor-tax').textContent = `${(laborTaxRate * 100).toFixed(0)}% = ${formatMoney(laborTax)}`;
       document.getElementById('quote-mileage').textContent = formatMoney(mileageFee);
       document.getElementById('quote-total').textContent = formatMoney(total);
       quoteForm.elements.namedItem('one_way_route_miles').value = calculatedRoute.miles.toFixed(1);
       quoteForm.elements.namedItem('estimated_labor_amount').value = formatMoney(laborAmount);
+      quoteForm.elements.namedItem('estimated_labor_tax_rate').value = `${(laborTaxRate * 100).toFixed(0)}%`;
+      quoteForm.elements.namedItem('estimated_labor_tax').value = formatMoney(laborTax);
       quoteForm.elements.namedItem('estimated_mileage_fee').value = formatMoney(mileageFee);
       quoteForm.elements.namedItem('preliminary_estimate').value = formatMoney(total);
       estimatePanel.hidden = false;
@@ -210,23 +224,36 @@ document.addEventListener('DOMContentLoaded', () => {
       routeStatus.textContent = '';
       quoteForm.elements.namedItem('one_way_route_miles').value = '';
       quoteForm.elements.namedItem('estimated_labor_amount').value = '';
+      quoteForm.elements.namedItem('estimated_labor_tax_rate').value = '';
+      quoteForm.elements.namedItem('estimated_labor_tax').value = '';
       quoteForm.elements.namedItem('estimated_mileage_fee').value = '';
       quoteForm.elements.namedItem('preliminary_estimate').value = '';
     });
     hoursInput.addEventListener('input', updateEstimate);
+    stateInput.addEventListener('change', () => {
+      const isPennsylvania = stateInput.value === 'PA';
+      countyField.hidden = !isPennsylvania;
+      countyInput.disabled = !isPennsylvania;
+      countyInput.required = isPennsylvania;
+      countyInput.value = '';
+      updateEstimate();
+    });
+    countyInput.addEventListener('change', updateEstimate);
 
     calculateButton.addEventListener('click', async () => {
-      if (!locationInput.reportValidity() || !hoursInput.reportValidity()) {
+      if (!locationInput.reportValidity() || !hoursInput.reportValidity() ||
+          !stateInput.reportValidity() || !countyInput.reportValidity()) {
         return;
       }
 
       calculateButton.disabled = true;
       routeStatus.textContent = 'Calculating the Google Maps driving route from Fort Eustis...';
+      const address = locationInput.value.trim();
       try {
         const Route = await getGoogleRouteClass();
         const { routes } = await Route.computeRoutes({
           origin,
-          destination: locationInput.value.trim(),
+          destination: address,
           travelMode: 'DRIVING',
           fields: ['distanceMeters'],
         });
@@ -235,8 +262,12 @@ document.addEventListener('DOMContentLoaded', () => {
           throw new Error('Google Maps did not return a driving route');
         }
 
+        if (address !== locationInput.value.trim()) {
+          routeStatus.textContent = 'The service address changed. Calculate the route again.';
+          return;
+        }
         const miles = Number((route.distanceMeters / 1609.344).toFixed(1));
-        calculatedRoute = { address: locationInput.value.trim(), miles };
+        calculatedRoute = { address, miles };
         const mapUrl = new URL('https://www.google.com/maps/dir/');
         mapUrl.searchParams.set('api', '1');
         mapUrl.searchParams.set('origin', origin);
@@ -287,6 +318,9 @@ document.addEventListener('DOMContentLoaded', () => {
         }
         submitStatus.textContent = 'Your request was sent. We will follow up within one business day.';
         quoteForm.reset();
+        countyField.hidden = true;
+        countyInput.disabled = true;
+        countyInput.required = false;
         calculatedRoute = null;
         estimatePanel.hidden = true;
         routeStatus.textContent = '';

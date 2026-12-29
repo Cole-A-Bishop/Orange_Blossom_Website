@@ -147,10 +147,10 @@
               experience that includes combat operations, special operations, maintenance, logistics, and several overseas
               deployments. Cole developed his technical skills as a Marine Engineering Officer 
               and Chief Engineer onboard Landing Craft Utility vessels,
-              where diagnosing and resolving complex mechanical, electrical, and hydraulic problems became an integral part of his career. 
+              where diagnosing and resolving complex mechanical, electrical, and hydraulic problems became an integral part of his daily life. 
               With many similarities between marine and RV systems, 
               Cole has built upon that foundation through RV Technical Institute training and industry certifications. 
-              As he approaches military retirement, Cole’s goal is to build something meaningful for his family. 
+              As he approaches military retirement, Cole’s goal is to build something meaningful for his family and local community. 
               A lifelong tinkerer, he enjoys working with his hands, understanding how things work, 
               and finding practical solutions to challenging problems. 
               Cole brings the same dedication, resourcefulness, and attention to detail that have defined his military career to helping you get back on the road safely and efficiently.
@@ -242,7 +242,7 @@
         <div class="section-heading">
           <h2>Request a General Estimate</h2>
           <p>
-            Enter the RV’s service location to calculate one-way Google Maps driving distance from the Fort Eustis Welcome Center.
+            Enter the RV’s service location and select the matching state to calculate one-way Google Maps driving distance from the Fort Eustis Welcome Center.
             Estimates use your requested labor hours and published pricing; final pricing is confirmed after we review
             the repair. You can calculate an estimate without contact details; provide them below if you decide to
             email a quote request.
@@ -281,6 +281,23 @@
               Approximate labor hours (1-hour minimum)
               <input type="number" name="labor_hours" min="1" step="0.5" value="1" required />
             </label>
+            <label class="quote-field">
+              Service state
+              <select name="service_state" required>
+                <option value="">Choose a state</option>
+                <option value="VA">Virginia</option>
+                <option value="PA">Pennsylvania</option>
+              </select>
+            </label>
+            <label class="quote-field" id="quote-county-field" hidden>
+              Pennsylvania service county
+              <select name="service_county" disabled>
+                <option value="">Choose a county</option>
+                <option value="allegheny">Allegheny</option>
+                <option value="philadelphia">Philadelphia</option>
+                <option value="other">Another Pennsylvania county</option>
+              </select>
+            </label>
             <label class="quote-field quote-field--wide">
               RV service location
               <input
@@ -303,13 +320,14 @@
               <div><dt>One-way Google Maps route</dt><dd id="quote-distance"></dd></div>
               <div><dt>Call-out fee</dt><dd>$150.00</dd></div>
               <div><dt>Estimated labor</dt><dd id="quote-labor"></dd></div>
+              <div><dt>Estimated labor tax</dt><dd id="quote-labor-tax"></dd></div>
               <div><dt>Mileage beyond the first 25 miles</dt><dd id="quote-mileage"></dd></div>
               <div class="quote-estimate-total"><dt>Estimated total</dt><dd id="quote-total"></dd></div>
             </dl>
             <a class="quote-map-link" id="quote-map-link" target="_blank" rel="noopener noreferrer">
               View this route in Google Maps
             </a>
-            <p>Parts, additional labor, and final service availability are confirmed after we review your request.</p>
+            <p>Labor tax is an estimate based on the service state and, in Pennsylvania, county. Parts, other applicable taxes, additional labor, and service availability are confirmed after we review your request.</p>
           </div>
           <h3>Send your quote request</h3>
           <h4>Quote information</h4>
@@ -371,6 +389,8 @@
           <input type="hidden" name="one_way_route_miles" />
           <input type="hidden" name="call_out_fee" value="150.00" />
           <input type="hidden" name="estimated_labor_amount" />
+          <input type="hidden" name="estimated_labor_tax_rate" />
+          <input type="hidden" name="estimated_labor_tax" />
           <input type="hidden" name="estimated_mileage_fee" />
           <input type="hidden" name="preliminary_estimate" />
           <button class="button primary quote-button" id="submit-quote" type="submit" disabled>
