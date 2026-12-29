@@ -242,61 +242,18 @@
         <div class="section-heading">
           <h2>Request a General Estimate</h2>
           <p>
-            Enter the RV’s service location and select the matching state to calculate one-way Google Maps driving distance from the Fort Eustis Welcome Center.
+            Enter the RV’s service location to calculate one-way Google Maps driving distance from the Fort Eustis Welcome Center.
             Estimates use your requested labor hours and published pricing; final pricing is confirmed after we review
             the repair. You can calculate an estimate without contact details; provide them below if you decide to
             email a quote request.
           </p>
-          <p>Parts are not included in this estimate and are charged at cost, with no markup.</p>
+          <p>Taxes and parts are not included in this estimate. Parts are charged at cost, with no markup.</p>
         </div>
         <form class="quote-form" id="quote-form">
-          <h3>Service details</h3>
           <div class="quote-fields">
-            <label class="quote-field">
-              RV component or system
-              <select name="component" required>
-                <option value="">Choose a component or system</option>
-                <option>Furnace</option>
-                <option>A/C System</option>
-                <option>Plumbing</option>
-                <option>Water Heater</option>
-                <option>Refrigerator</option>
-                <option>Electrical System</option>
-                <option>Battery and Charging System</option>
-                <option>LP Gas System</option>
-                <option>Slide-out</option>
-                <option>Awning</option>
-                <option>Leveling System</option>
-                <option>Roof and Seals</option>
-                <option>Safety System</option>
-                <option>Chassis</option>
-                <option>Other / Not Sure</option>
-              </select>
-            </label>
-            <label class="quote-field quote-field--wide">
-              Describe the issue
-              <textarea name="issue_details" rows="5" placeholder="Please describe the issue and any relevant details." required></textarea>
-            </label>
             <label class="quote-field">
               Approximate labor hours (1-hour minimum)
               <input type="number" name="labor_hours" min="1" step="0.5" value="1" required />
-            </label>
-            <label class="quote-field">
-              Service state
-              <select name="service_state" required>
-                <option value="">Choose a state</option>
-                <option value="VA">Virginia</option>
-                <option value="PA">Pennsylvania</option>
-              </select>
-            </label>
-            <label class="quote-field" id="quote-county-field" hidden>
-              Pennsylvania service county
-              <select name="service_county" disabled>
-                <option value="">Choose a county</option>
-                <option value="allegheny">Allegheny</option>
-                <option value="philadelphia">Philadelphia</option>
-                <option value="other">Another Pennsylvania county</option>
-              </select>
             </label>
             <label class="quote-field quote-field--wide">
               RV service location
@@ -320,14 +277,13 @@
               <div><dt>One-way Google Maps route</dt><dd id="quote-distance"></dd></div>
               <div><dt>Call-out fee</dt><dd>$150.00</dd></div>
               <div><dt>Estimated labor</dt><dd id="quote-labor"></dd></div>
-              <div><dt>Estimated labor tax</dt><dd id="quote-labor-tax"></dd></div>
               <div><dt>Mileage beyond the first 25 miles</dt><dd id="quote-mileage"></dd></div>
               <div class="quote-estimate-total"><dt>Estimated total</dt><dd id="quote-total"></dd></div>
             </dl>
             <a class="quote-map-link" id="quote-map-link" target="_blank" rel="noopener noreferrer">
               View this route in Google Maps
             </a>
-            <p>Labor tax is an estimate based on the service state and, in Pennsylvania, county. Parts, other applicable taxes, additional labor, and service availability are confirmed after we review your request.</p>
+            <p>Taxes are not included in this estimate. Parts, additional labor, and service availability are confirmed after we review your request.</p>
           </div>
           <h3>Send your quote request</h3>
           <h4>Quote information</h4>
@@ -367,6 +323,27 @@
               RV year (optional)
               <input type="text" name="rv_year" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" placeholder="e.g., 2020" title="Enter a four-digit year" />
             </label>
+            <label class="quote-field quote-field--wide">
+              RV component or system (required)
+              <select name="component" required>
+                <option value="">Choose a component or system</option>
+                <option>Furnace</option>
+                <option>A/C System</option>
+                <option>Plumbing</option>
+                <option>Water Heater</option>
+                <option>Refrigerator</option>
+                <option>Electrical System</option>
+                <option>Battery and Charging System</option>
+                <option>LP Gas System</option>
+                <option>Slide-out</option>
+                <option>Awning</option>
+                <option>Leveling System</option>
+                <option>Roof and Seals</option>
+                <option>Safety System</option>
+                <option>Chassis</option>
+                <option>Other / Not Sure</option>
+              </select>
+            </label>
           </div>
           <div class="quote-fields">
             <label class="quote-field">
@@ -381,6 +358,10 @@
               Phone number (required)
               <input type="tel" name="phone" autocomplete="tel" required />
             </label>
+            <label class="quote-field quote-field--wide">
+              Describe the issue (optional). 
+              <textarea name="issue_details" rows="5" placeholder="The more information you provide, the better our technician can help."></textarea>
+            </label>
           </div>
           <div class="quote-honeypot" aria-hidden="true">
             <label>Leave this field blank <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" /></label>
@@ -389,8 +370,6 @@
           <input type="hidden" name="one_way_route_miles" />
           <input type="hidden" name="call_out_fee" value="150.00" />
           <input type="hidden" name="estimated_labor_amount" />
-          <input type="hidden" name="estimated_labor_tax_rate" />
-          <input type="hidden" name="estimated_labor_tax" />
           <input type="hidden" name="estimated_mileage_fee" />
           <input type="hidden" name="preliminary_estimate" />
           <button class="button primary quote-button" id="submit-quote" type="submit" disabled>
