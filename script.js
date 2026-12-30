@@ -145,20 +145,25 @@ document.addEventListener('DOMContentLoaded', () => {
       }
       if (!googleRoutesPromise) {
         googleRoutesPromise = new Promise((resolve, reject) => {
-          if (window.google?.maps?.importLibrary) {
+          if (typeof window.google?.maps?.importLibrary === 'function') {
             resolve(window.google.maps);
             return;
           }
 
           const script = document.createElement('script');
           const scriptUrl = new URL('https://maps.googleapis.com/maps/api/js');
+          window.initQuoteGoogleMaps = () => {
+            delete window.initQuoteGoogleMaps;
+            resolve(window.google.maps);
+          };
           scriptUrl.searchParams.set('key', googleMapsApiKey);
           scriptUrl.searchParams.set('v', 'weekly');
           scriptUrl.searchParams.set('loading', 'async');
+          scriptUrl.searchParams.set('callback', 'initQuoteGoogleMaps');
           script.src = scriptUrl.href;
           script.async = true;
-          script.onload = () => resolve(window.google.maps);
           script.onerror = () => {
+            delete window.initQuoteGoogleMaps;
             script.remove();
             reject(new Error('Unable to load the Google Maps JavaScript API'));
           };

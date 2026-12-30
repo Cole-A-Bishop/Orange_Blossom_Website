@@ -233,6 +233,33 @@ h1 {
   grid-template-columns: repeat(3, 1fr);
 }
 
+.cert-category {
+  padding: 0 1.5rem 1rem;
+}
+
+.cert-category summary {
+  padding: 1rem 1.25rem;
+  border-radius: 0.75rem;
+  background: #ffffff;
+  box-shadow: 0 8px 20px rgba(70, 37, 20, 0.06);
+  color: #af5b2b;
+  cursor: pointer;
+}
+
+.cert-category summary h2 {
+  display: inline;
+  font-size: 1.1rem;
+}
+
+.cert-category summary:focus-visible {
+  outline: 3px solid #2c1d16;
+  outline-offset: 3px;
+}
+
+.cert-category .card-grid {
+  margin-top: 1rem;
+}
+
 @media (max-width: 768px) {
   .card-grid--certs {
     grid-template-columns: 1fr;
@@ -243,6 +270,10 @@ h1 {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
   gap: 1.25rem;
+}
+
+#services .service-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
 }
 
 .service-item {
@@ -293,6 +324,11 @@ h1 {
 
 .quote-field--wide {
   grid-column: 1 / -1;
+}
+
+.quote-field small {
+  font-size: 0.9rem;
+  font-weight: 400;
 }
 
 .quote-field input,

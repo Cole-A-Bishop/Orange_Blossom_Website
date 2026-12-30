@@ -123,6 +123,7 @@
         <ul class="nav-links" id="primary-nav">
           <li><a href="#contact">Contact</a></li>
           <li><a href="#quote">Get a Quote</a></li>
+          <li><a href="#services">Services</a></li>
           <li><a href="#service-map">Service Area</a></li>
           <li><a href="#pricing">Pricing</a></li>
           <li><a href="#certifications">Certifications</a></li>
@@ -139,6 +140,11 @@
               Orange Blossom Mobile RV Solutions is a family-owned, mobile RV technician business
               that brings solutions to you. Open on nights and weekends, we
               service RVs throughout the Hampton Roads Region.
+            </p>
+            <p class="about-copy">
+              <strong>Availability:</strong><br />
+              Monday–Friday: 5:00 PM–8:00 PM<br />
+              Saturday–Sunday: 8:00 AM–8:00 PM
             </p>
             <!-- <h3 class="about-subheading">Who We Are:</h3> -->
             <h4 class="about-name">Cole – Technician, Owner</h4>
@@ -190,6 +196,39 @@
               alt="RV Technical Institute Level 1 and 2 technician and Level 3 chassis, slide-out, electrical, and electronics specialist badges"
               class="site-logo-img"
             />
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="services">
+        <div class="section-heading">
+          <h2>RV Systems We Service</h2>
+          <p>Service availability is confirmed after we review your request.</p>
+        </div>
+        <div class="service-grid">
+          <div class="service-item">
+            <h3>A/C and Heating</h3>
+            <p>Air conditioning and furnaces</p>
+          </div>
+          <div class="service-item">
+            <h3>Electrical and Power</h3>
+            <p>Electrical systems, batteries, and charging systems</p>
+          </div>
+          <div class="service-item">
+            <h3>Plumbing and Water</h3>
+            <p>Plumbing and water heaters</p>
+          </div>
+          <div class="service-item">
+            <h3>Refrigerators</h3>
+            <p>RV refrigerator systems</p>
+          </div>
+          <div class="service-item">
+            <h3>Slide-outs and Leveling</h3>
+            <p>Slide-outs and leveling systems</p>
+          </div>
+          <div class="service-item">
+            <h3>Exterior</h3>
+            <p>Awnings, roofs, and seals</p>
           </div>
         </div>
       </section>
@@ -251,10 +290,11 @@
         </div>
         <form class="quote-form" id="quote-form">
           <div class="quote-fields">
-            <label class="quote-field">
-              Approximate labor hours (1-hour minimum)
-              <input type="number" name="labor_hours" min="1" step="0.5" value="1" required />
-            </label>
+            <div class="quote-field">
+              <label for="quote-labor-hours">Approximate labor hours (1-hour minimum)</label>
+              <input type="number" id="quote-labor-hours" name="labor_hours" min="1" step="0.5" value="1" aria-describedby="quote-labor-help" required />
+              <small id="quote-labor-help">Not sure? Leave this at 1 hour for a starting estimate. Actual labor time may be higher and will be confirmed after we review the repair.</small>
+            </div>
             <label class="quote-field quote-field--wide">
               RV service location
               <input
@@ -435,8 +475,9 @@
         </div>
       </section>
 
-      <section class="section" id="ac-systems-training">
-        <div class="section-heading"><h2>Vendor A/C Systems Certifications</h2></div>
+      <section class="section cert-category" id="ac-systems-training">
+        <details>
+          <summary><h2>Vendor A/C Systems Certifications</h2></summary>
         <div class="card-grid card-grid--certs">
           <article class="card">
             <img
@@ -460,10 +501,12 @@
             />
           </article>
         </div>
+        </details>
       </section>
 
-      <section class="section" id="awning-repair-systems-training">
-        <div class="section-heading"><h2>Vendor Awning Systems Certifications</h2></div>
+      <section class="section cert-category" id="awning-repair-systems-training">
+        <details>
+          <summary><h2>Vendor Awning Systems Certifications</h2></summary>
         <div class="card-grid card-grid--certs">
           <article class="card">
             <img
@@ -487,10 +530,12 @@
             />
           </article>
         </div>
+        </details>
       </section>
 
-      <section class="section" id="chassis-training">
-        <div class="section-heading"><h2>Vendor Chassis Certifications</h2></div>
+      <section class="section cert-category" id="chassis-training">
+        <details>
+          <summary><h2>Vendor Chassis Certifications</h2></summary>
         <div class="card-grid card-grid--certs">
           <article class="card">
             <img
@@ -521,10 +566,12 @@
             />
           </article>
         </div>
+        </details>
       </section>
 
-      <section class="section" id="electrical-systems-training">
-        <div class="section-heading"><h2>Vendor Electrical Systems Certifications</h2></div>
+      <section class="section cert-category" id="electrical-systems-training">
+        <details>
+          <summary><h2>Vendor Electrical Systems Certifications</h2></summary>
         <div class="card-grid card-grid--certs">
           <article class="card">
             <img
@@ -597,10 +644,12 @@
             />
           </article>
         </div>
+        </details>
       </section>
 
-      <section class="section" id="electronic-systems-training">
-        <div class="section-heading"><h2>Vendor Electronic Systems Certifications</h2></div>
+      <section class="section cert-category" id="electronic-systems-training">
+        <details>
+          <summary><h2>Vendor Electronic Systems Certifications</h2></summary>
         <div class="card-grid card-grid--certs">
           <article class="card">
             <img
@@ -645,10 +694,12 @@
             />
           </article>
         </div>
+        </details>
       </section>
 
-      <section class="section" id="furnace-systems-training">
-        <div class="section-heading"><h2>Vendor Furnace Systems Certifications</h2></div>
+      <section class="section cert-category" id="furnace-systems-training">
+        <details>
+          <summary><h2>Vendor Furnace Systems Certifications</h2></summary>
         <div class="card-grid card-grid--certs">
           <article class="card">
             <img
@@ -665,10 +716,12 @@
             />
           </article>
         </div>
+        </details>
       </section>
 
-      <section class="section" id="leveling-systems-training">
-        <div class="section-heading"><h2>Vendor Leveling Systems Certifications</h2></div>
+      <section class="section cert-category" id="leveling-systems-training">
+        <details>
+          <summary><h2>Vendor Leveling Systems Certifications</h2></summary>
         <div class="card-grid card-grid--certs">
           <article class="card">
             <img
@@ -706,10 +759,12 @@
             />
           </article>
         </div>
+        </details>
       </section>
 
-      <section class="section" id="refrigerator-systems-training">
-        <div class="section-heading"><h2>Vendor Refrigerator Systems Certifications</h2></div>
+      <section class="section cert-category" id="refrigerator-systems-training">
+        <details>
+          <summary><h2>Vendor Refrigerator Systems Certifications</h2></summary>
         <div class="card-grid card-grid--certs">
           <article class="card">
             <img
@@ -726,10 +781,12 @@
             />
           </article>
         </div>
+        </details>
       </section>
 
-      <section class="section" id="water-heater-training">
-        <div class="section-heading"><h2>Vendor Water Heater Systems Certifications</h2></div>
+      <section class="section cert-category" id="water-heater-training">
+        <details>
+          <summary><h2>Vendor Water Heater Systems Certifications</h2></summary>
         <div class="card-grid card-grid--certs">
           <article class="card">
             <img
@@ -753,6 +810,7 @@
             />
           </article>
         </div>
+        </details>
       </section>
 
     </main>
